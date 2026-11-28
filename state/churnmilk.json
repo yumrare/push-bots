@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "european-style-butter",
+    "last_slug": "whipped-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -157,6 +157,10 @@
       "european-style-butter": {
         "at": "2026-11-27T23:23:41.149521+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ddgi2sxp2b"
+      },
+      "whipped-butter": {
+        "at": "2026-11-28T22:06:39.141887+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fplp5dlq22"
       }
     }
   },
@@ -604,6 +608,13 @@
       "name": "The Melting Cheese Guide",
       "at": "2026-11-28T00:31:09.262228+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dh7k7qym23"
+    },
+    {
+      "kind": "feature",
+      "slug": "whipped-butter",
+      "name": "Whipped Butter",
+      "at": "2026-11-28T22:06:39.141892+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fplp5dlq22"
     }
   ],
   "reader": {
@@ -946,6 +957,10 @@
       "feature:european-style-butter": {
         "at": "2026-11-27T23:23:28.874895+00:00",
         "id": "117690978055573772"
+      },
+      "feature:whipped-butter": {
+        "at": "2026-11-28T22:06:27.089857+00:00",
+        "id": "117696337466395566"
       }
     }
   },
@@ -1122,6 +1137,10 @@
       "feature:european-style-butter": {
         "at": "2026-11-27T23:23:41.149495+00:00",
         "id": "d1dd3634b04023399029456095ec1eaf7ef27b4b595114d83fb4e4c45ecbf0d8"
+      },
+      "feature:whipped-butter": {
+        "at": "2026-11-28T22:06:39.141864+00:00",
+        "id": "e8d476f9ec89abcbd282e00591c18ea7f0e6b74480cf72f1b293493edc8b9feb"
       }
     }
   }

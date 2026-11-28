@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "cornbread",
+    "last_slug": "grits",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -157,6 +157,10 @@
       "cornbread": {
         "at": "2026-11-27T23:24:16.510357+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ddhk7sip2u"
+      },
+      "grits": {
+        "at": "2026-11-28T22:07:14.807213+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fpmppgbe25"
       }
     }
   },
@@ -604,6 +608,13 @@
       "name": "Roux & lumps, solved",
       "at": "2026-11-28T00:31:29.908314+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dha5vy3k2a"
+    },
+    {
+      "kind": "feature",
+      "slug": "grits",
+      "name": "Grits",
+      "at": "2026-11-28T22:07:14.807224+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fpmppgbe25"
     }
   ],
   "reader": {
@@ -946,6 +957,10 @@
       "feature:cornbread": {
         "at": "2026-11-27T23:24:04.556393+00:00",
         "id": "117690980391441890"
+      },
+      "feature:grits": {
+        "at": "2026-11-28T22:07:02.554695+00:00",
+        "id": "117696339797857399"
       }
     }
   },
@@ -1130,6 +1145,10 @@
       "feature:cornbread": {
         "at": "2026-11-27T23:24:16.510333+00:00",
         "id": "c02be97c0dba08e52f71853ea880d8a82aa578d1ddb9f929cc6a273eb6755ee4"
+      },
+      "feature:grits": {
+        "at": "2026-11-28T22:07:14.807181+00:00",
+        "id": "5362d73fd606a52be98a361149175b9c28c812ea16af07ad19817d0652e49b42"
       }
     }
   }
