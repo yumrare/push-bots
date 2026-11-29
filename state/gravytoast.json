@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "grits",
+    "last_slug": "hash-brown-base",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -161,6 +161,10 @@
       "grits": {
         "at": "2026-11-28T22:07:14.807213+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fpmppgbe25"
+      },
+      "hash-brown-base": {
+        "at": "2026-11-29T22:08:22.641239+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ia5nur422i"
       }
     }
   },
@@ -615,6 +619,13 @@
       "name": "Grits",
       "at": "2026-11-28T22:07:14.807224+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3fpmppgbe25"
+    },
+    {
+      "kind": "feature",
+      "slug": "hash-brown-base",
+      "name": "Hash-Brown Base",
+      "at": "2026-11-29T22:08:22.641246+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ia5nur422i"
     }
   ],
   "reader": {
@@ -965,6 +976,10 @@
       "feature:grits": {
         "at": "2026-11-28T22:07:02.554695+00:00",
         "id": "117696339797857399"
+      },
+      "feature:hash-brown-base": {
+        "at": "2026-11-29T22:08:10.281994+00:00",
+        "id": "117702006543655033"
       }
     }
   },
@@ -1153,6 +1168,10 @@
       "feature:grits": {
         "at": "2026-11-28T22:07:14.807181+00:00",
         "id": "5362d73fd606a52be98a361149175b9c28c812ea16af07ad19817d0652e49b42"
+      },
+      "feature:hash-brown-base": {
+        "at": "2026-11-29T22:08:22.641215+00:00",
+        "id": "59dcbe2038ad97b5bc40d87f7ab415d498ceec59f2fab92d80e134f0b23a0731"
       }
     }
   }
