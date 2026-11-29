@@ -626,6 +626,13 @@
       "name": "Hash-Brown Base",
       "at": "2026-11-29T22:08:22.641246+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ia5nur422i"
+    },
+    {
+      "kind": "roundup",
+      "slug": "weekly",
+      "name": "Weekly roundup",
+      "at": "2026-11-29T22:41:02.233613+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3iby4cwx22r"
     }
   ],
   "reader": {
@@ -980,6 +987,10 @@
       "feature:hash-brown-base": {
         "at": "2026-11-29T22:08:10.281994+00:00",
         "id": "117702006543655033"
+      },
+      "roundup:2026-11-29": {
+        "at": "2026-11-29T22:40:50.138441+00:00",
+        "id": "117702134985104924"
       }
     }
   },
@@ -1172,6 +1183,10 @@
       "feature:hash-brown-base": {
         "at": "2026-11-29T22:08:22.641215+00:00",
         "id": "59dcbe2038ad97b5bc40d87f7ab415d498ceec59f2fab92d80e134f0b23a0731"
+      },
+      "roundup:2026-11-29": {
+        "at": "2026-11-29T22:41:02.233588+00:00",
+        "id": "e169d3229fdef3cfc32638fb19567f79ef86be00263942f04b81f8cc406a28ca"
       }
     }
   }

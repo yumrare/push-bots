@@ -626,6 +626,13 @@
       "name": "Brown Butter",
       "at": "2026-11-29T22:07:46.652962+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ia4mreqz25"
+    },
+    {
+      "kind": "roundup",
+      "slug": "weekly",
+      "name": "Weekly roundup",
+      "at": "2026-11-29T22:40:29.045781+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ibx3n6fb2a"
     }
   ],
   "reader": {
@@ -980,6 +987,10 @@
       "feature:brown-butter": {
         "at": "2026-11-29T22:07:34.346605+00:00",
         "id": "117702004187446306"
+      },
+      "roundup:2026-11-29": {
+        "at": "2026-11-29T22:40:16.787023+00:00",
+        "id": "117702132779248569"
       }
     }
   },
@@ -1164,6 +1175,10 @@
       "feature:brown-butter": {
         "at": "2026-11-29T22:07:46.652933+00:00",
         "id": "ded31be16020fd452f09f7d548f843e43989cb890be236597c805b1dfb858521"
+      },
+      "roundup:2026-11-29": {
+        "at": "2026-11-29T22:40:29.045754+00:00",
+        "id": "2092b9fa2d5ee0b1515424b675078fa9b0b86178db71e9ed0874fbd3b3eb3b50"
       }
     }
   }
