@@ -1,5 +1,5 @@
-# Push-bots fleet report — 2026-11-30 02:10 UTC
+# Push-bots fleet report — 2026-12-01 09:33 UTC
 
-- **churnmilk**: 41 features posted; last Brown Butter 4h ago — ok; 0 Tumblr mirrors; 48 Mastodon mirrors; 46 Nostr mirrors
-- **gravytoast**: 41 features posted; last Hash-Brown Base 4h ago — ok; 0 Tumblr mirrors; 48 Mastodon mirrors; 48 Nostr mirrors
-- **overpepper**: 24 features posted; last Hot Pepper Sauce 418h ago — STALE (>48h); 0 Tumblr mirrors; 32 Mastodon mirrors; 30 Nostr mirrors
+- **churnmilk**: 42 features posted; last Ghee 4h ago — ok; 0 Tumblr mirrors; 49 Mastodon mirrors; 47 Nostr mirrors
+- **gravytoast**: 42 features posted; last Fried Mush 4h ago — ok; 0 Tumblr mirrors; 49 Mastodon mirrors; 49 Nostr mirrors
+- **overpepper**: 24 features posted; last Hot Pepper Sauce 450h ago — STALE (>48h); 0 Tumblr mirrors; 32 Mastodon mirrors; 30 Nostr mirrors
