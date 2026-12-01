@@ -173,7 +173,7 @@
     }
   },
   "guide": {
-    "last_label": "The Melting Cheese Guide",
+    "last_label": "All dairy guides",
     "posted": {
       "The Dairy Storage Chart": {
         "at": "2026-11-26T00:58:42.372005+00:00",
@@ -184,8 +184,8 @@
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dh7k7qym23"
       },
       "All dairy guides": {
-        "at": "2026-11-24T03:18:09.038954+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n2zoohyhcj22"
+        "at": "2026-12-01T07:41:47.749241+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoe3ntc2v"
       }
     }
   },
@@ -644,6 +644,13 @@
       "name": "Ghee",
       "at": "2026-12-01T05:44:08.986397+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lk34457d2b"
+    },
+    {
+      "kind": "guide",
+      "slug": "All dairy guides",
+      "name": "All dairy guides",
+      "at": "2026-12-01T07:41:47.749262+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoe3ntc2v"
     }
   ],
   "reader": {

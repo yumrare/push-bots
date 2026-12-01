@@ -101,7 +101,7 @@
     }
   },
   "guide": {
-    "last_label": "The Warm shelf",
+    "last_label": "The Overpeppered shelf",
     "posted": {
       "The Heat Guide": {
         "at": "2026-11-18T23:22:37.720360+00:00",
@@ -124,8 +124,8 @@
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dharlazg2b"
       },
       "The Overpeppered shelf": {
-        "at": "2026-11-16T18:05:40.430968+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n2h4k4rkge2s"
+        "at": "2026-12-01T07:42:30.085982+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqpmhvfk27"
       }
     }
   },
@@ -444,6 +444,13 @@
       "name": "The Warm shelf",
       "at": "2026-11-28T00:31:50.538371+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dharlazg2b"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Overpeppered shelf",
+      "name": "The Overpeppered shelf",
+      "at": "2026-12-01T07:42:30.086002+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqpmhvfk27"
     }
   ],
   "reader": {
