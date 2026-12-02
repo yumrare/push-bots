@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "ghee",
+    "last_slug": "cream-cheese",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -169,6 +169,10 @@
       "ghee": {
         "at": "2026-12-01T05:44:08.986392+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lk34457d2b"
+      },
+      "cream-cheese": {
+        "at": "2026-12-02T13:04:05.598241+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot55jtfq2z"
       }
     }
   },
@@ -651,6 +655,13 @@
       "name": "All dairy guides",
       "at": "2026-12-01T07:41:47.749262+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoe3ntc2v"
+    },
+    {
+      "kind": "feature",
+      "slug": "cream-cheese",
+      "name": "Cream Cheese",
+      "at": "2026-12-02T13:04:05.598249+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot55jtfq2z"
     }
   ],
   "reader": {
@@ -1021,6 +1032,10 @@
       "feature:ghee": {
         "at": "2026-12-01T05:43:41.087747+00:00",
         "id": "117709460008072082"
+      },
+      "feature:cream-cheese": {
+        "at": "2026-12-02T13:03:53.159541+00:00",
+        "id": "117716853257299470"
       }
     }
   },
@@ -1213,6 +1228,10 @@
       "feature:ghee": {
         "at": "2026-12-01T05:44:08.986361+00:00",
         "id": "eb2545b08dd91abb2eb2f3b093892c562347d3b3827a65c3824d5b477c11f13b"
+      },
+      "feature:cream-cheese": {
+        "at": "2026-12-02T13:04:05.598219+00:00",
+        "id": "d5613c9895447acc36abe785e66dbeb9f231e078f59c2561e1b26415bf5db360"
       }
     }
   }

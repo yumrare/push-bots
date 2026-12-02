@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "fried-mush",
+    "last_slug": "johnnycake",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -169,6 +169,10 @@
       "fried-mush": {
         "at": "2026-12-01T05:44:51.684397+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lk4lwtmt2i"
+      },
+      "johnnycake": {
+        "at": "2026-12-02T13:04:40.594492+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot67rhxz2e"
       }
     }
   },
@@ -651,6 +655,13 @@
       "name": "All gravy guides",
       "at": "2026-12-01T07:42:09.253706+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoymggk2s"
+    },
+    {
+      "kind": "feature",
+      "slug": "johnnycake",
+      "name": "Johnnycake",
+      "at": "2026-12-02T13:04:40.594499+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot67rhxz2e"
     }
   ],
   "reader": {
@@ -1021,6 +1032,10 @@
       "feature:fried-mush": {
         "at": "2026-12-01T05:44:29.947684+00:00",
         "id": "117709463208858127"
+      },
+      "feature:johnnycake": {
+        "at": "2026-12-02T13:04:28.560092+00:00",
+        "id": "117716855573437387"
       }
     }
   },
@@ -1221,6 +1236,10 @@
       "feature:fried-mush": {
         "at": "2026-12-01T05:44:51.684360+00:00",
         "id": "2afb190c79b4548eac035f9c2aed4757b3ac1becc1d2d1626c18ddc4b3c37412"
+      },
+      "feature:johnnycake": {
+        "at": "2026-12-02T13:04:40.594465+00:00",
+        "id": "df4a113886bbcee47ac4511cf09159ba8441ca4a8fe27820c46367090eebc25f"
       }
     }
   }
