@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "cream-cheese",
+    "last_slug": "clarified-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -173,6 +173,10 @@
       "cream-cheese": {
         "at": "2026-12-02T13:04:05.598241+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot55jtfq2z"
+      },
+      "clarified-butter": {
+        "at": "2026-12-03T17:13:15.452426+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrjmhemr2i"
       }
     }
   },
@@ -662,6 +666,13 @@
       "name": "Cream Cheese",
       "at": "2026-12-02T13:04:05.598249+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot55jtfq2z"
+    },
+    {
+      "kind": "feature",
+      "slug": "clarified-butter",
+      "name": "Clarified Butter",
+      "at": "2026-12-03T17:13:15.452432+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrjmhemr2i"
     }
   ],
   "reader": {
@@ -1040,6 +1051,10 @@
       "feature:cream-cheese": {
         "at": "2026-12-02T13:03:53.159541+00:00",
         "id": "117716853257299470"
+      },
+      "feature:clarified-butter": {
+        "at": "2026-12-03T17:13:03.212427+00:00",
+        "id": "117723495322112185"
       }
     }
   },
@@ -1236,6 +1251,10 @@
       "feature:cream-cheese": {
         "at": "2026-12-02T13:04:05.598219+00:00",
         "id": "d5613c9895447acc36abe785e66dbeb9f231e078f59c2561e1b26415bf5db360"
+      },
+      "feature:clarified-butter": {
+        "at": "2026-12-03T17:13:15.452401+00:00",
+        "id": "0ac9b6726504ef98439a4f13610ad209a7baec032859b15e7013c98c93bc27b8"
       }
     }
   }

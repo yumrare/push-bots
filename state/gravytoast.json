@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "johnnycake",
+    "last_slug": "bagel",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -173,6 +173,10 @@
       "johnnycake": {
         "at": "2026-12-02T13:04:40.594492+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot67rhxz2e"
+      },
+      "bagel": {
+        "at": "2026-12-03T17:13:53.857352+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrkp3zdh2g"
       }
     }
   },
@@ -662,6 +666,13 @@
       "name": "Johnnycake",
       "at": "2026-12-02T13:04:40.594499+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3ot67rhxz2e"
+    },
+    {
+      "kind": "feature",
+      "slug": "bagel",
+      "name": "Bagel",
+      "at": "2026-12-03T17:13:53.857362+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrkp3zdh2g"
     }
   ],
   "reader": {
@@ -1040,6 +1051,10 @@
       "feature:johnnycake": {
         "at": "2026-12-02T13:04:28.560092+00:00",
         "id": "117716855573437387"
+      },
+      "feature:bagel": {
+        "at": "2026-12-03T17:13:41.112852+00:00",
+        "id": "117723497805333986"
       }
     }
   },
@@ -1244,6 +1259,10 @@
       "feature:johnnycake": {
         "at": "2026-12-02T13:04:40.594465+00:00",
         "id": "df4a113886bbcee47ac4511cf09159ba8441ca4a8fe27820c46367090eebc25f"
+      },
+      "feature:bagel": {
+        "at": "2026-12-03T17:13:53.857317+00:00",
+        "id": "a8c479f9848074904221669c25538ccc468da1c5f8da5909ff02e24855a28ab9"
       }
     }
   }
