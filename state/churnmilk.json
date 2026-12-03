@@ -181,11 +181,11 @@
     }
   },
   "guide": {
-    "last_label": "All dairy guides",
+    "last_label": "The Dairy Storage Chart",
     "posted": {
       "The Dairy Storage Chart": {
-        "at": "2026-11-26T00:58:42.372005+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n36hsxtyzg2v"
+        "at": "2026-12-03T18:46:43.436220+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwr6jqak2t"
       },
       "The Melting Cheese Guide": {
         "at": "2026-11-28T00:31:09.262213+00:00",
@@ -673,6 +673,13 @@
       "name": "Clarified Butter",
       "at": "2026-12-03T17:13:15.452432+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrjmhemr2i"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Dairy Storage Chart",
+      "name": "The Dairy Storage Chart",
+      "at": "2026-12-03T18:46:43.436238+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwr6jqak2t"
     }
   ],
   "reader": {

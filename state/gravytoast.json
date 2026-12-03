@@ -181,11 +181,11 @@
     }
   },
   "guide": {
-    "last_label": "All gravy guides",
+    "last_label": "The Gravy Chart",
     "posted": {
       "The Gravy Chart": {
-        "at": "2026-11-26T00:59:02.669931+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n36htl7gaa2i"
+        "at": "2026-12-03T18:47:03.925863+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwrs3a2o27"
       },
       "Roux & lumps, solved": {
         "at": "2026-11-28T00:31:29.908286+00:00",
@@ -673,6 +673,13 @@
       "name": "Bagel",
       "at": "2026-12-03T17:13:53.857362+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrkp3zdh2g"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Gravy Chart",
+      "name": "The Gravy Chart",
+      "at": "2026-12-03T18:47:03.925880+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwrs3a2o27"
     }
   ],
   "reader": {
