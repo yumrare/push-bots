@@ -101,15 +101,15 @@
     }
   },
   "guide": {
-    "last_label": "The Heat Guide",
+    "last_label": "Habanero, profiled",
     "posted": {
       "The Heat Guide": {
         "at": "2026-12-03T18:47:24.644242+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwsftaly2b"
       },
       "Habanero, profiled": {
-        "at": "2026-11-20T23:04:03.551216+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n2rp3eem5t2b"
+        "at": "2026-12-04T23:52:47.135621+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uydey5xn2z"
       },
       "Ghost pepper, profiled": {
         "at": "2026-11-24T03:18:49.994332+00:00",
@@ -458,6 +458,13 @@
       "name": "The Heat Guide",
       "at": "2026-12-03T18:47:24.644263+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwsftaly2b"
+    },
+    {
+      "kind": "guide",
+      "slug": "Habanero, profiled",
+      "name": "Habanero, profiled",
+      "at": "2026-12-04T23:52:47.135644+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uydey5xn2z"
     }
   ],
   "reader": {

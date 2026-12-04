@@ -185,15 +185,15 @@
     }
   },
   "guide": {
-    "last_label": "The Gravy Chart",
+    "last_label": "Roux & lumps, solved",
     "posted": {
       "The Gravy Chart": {
         "at": "2026-12-03T18:47:03.925863+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwrs3a2o27"
       },
       "Roux & lumps, solved": {
-        "at": "2026-11-28T00:31:29.908286+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3dha5vy3k2a"
+        "at": "2026-12-04T23:52:26.581841+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uycrey552e"
       },
       "All gravy guides": {
         "at": "2026-12-01T07:42:09.253687+00:00",
@@ -691,6 +691,13 @@
       "name": "Leftover Dressing Base",
       "at": "2026-12-04T22:27:37.422836+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utknysy52g"
+    },
+    {
+      "kind": "guide",
+      "slug": "Roux & lumps, solved",
+      "name": "Roux & lumps, solved",
+      "at": "2026-12-04T23:52:26.581861+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uycrey552e"
     }
   ],
   "reader": {
