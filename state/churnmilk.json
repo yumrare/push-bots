@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "clarified-butter",
+    "last_slug": "compound-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -177,6 +177,10 @@
       "clarified-butter": {
         "at": "2026-12-03T17:13:15.452426+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrjmhemr2i"
+      },
+      "compound-butter": {
+        "at": "2026-12-04T22:27:00.943886+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utjkvld32v"
       }
     }
   },
@@ -680,6 +684,13 @@
       "name": "The Dairy Storage Chart",
       "at": "2026-12-03T18:46:43.436238+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwr6jqak2t"
+    },
+    {
+      "kind": "feature",
+      "slug": "compound-butter",
+      "name": "Compound Butter",
+      "at": "2026-12-04T22:27:00.943893+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utjkvld32v"
     }
   ],
   "reader": {
@@ -1066,6 +1077,10 @@
       "feature:clarified-butter": {
         "at": "2026-12-03T17:13:03.212427+00:00",
         "id": "117723495322112185"
+      },
+      "feature:compound-butter": {
+        "at": "2026-12-04T22:26:48.469703+00:00",
+        "id": "117730391379475931"
       }
     }
   },
@@ -1266,6 +1281,10 @@
       "feature:clarified-butter": {
         "at": "2026-12-03T17:13:15.452401+00:00",
         "id": "0ac9b6726504ef98439a4f13610ad209a7baec032859b15e7013c98c93bc27b8"
+      },
+      "feature:compound-butter": {
+        "at": "2026-12-04T22:27:00.943855+00:00",
+        "id": "62ab181a49f4221e4453ce5c30da5c33eeb0ee44fecc047af26a6dcfe090d3b6"
       }
     }
   }

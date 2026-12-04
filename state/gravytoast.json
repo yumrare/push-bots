@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "bagel",
+    "last_slug": "dressing-base",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -177,6 +177,10 @@
       "bagel": {
         "at": "2026-12-03T17:13:53.857352+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rrkp3zdh2g"
+      },
+      "dressing-base": {
+        "at": "2026-12-04T22:27:37.422831+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utknysy52g"
       }
     }
   },
@@ -680,6 +684,13 @@
       "name": "The Gravy Chart",
       "at": "2026-12-03T18:47:03.925880+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwrs3a2o27"
+    },
+    {
+      "kind": "feature",
+      "slug": "dressing-base",
+      "name": "Leftover Dressing Base",
+      "at": "2026-12-04T22:27:37.422836+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utknysy52g"
     }
   ],
   "reader": {
@@ -1066,6 +1077,10 @@
       "feature:bagel": {
         "at": "2026-12-03T17:13:41.112852+00:00",
         "id": "117723497805333986"
+      },
+      "feature:dressing-base": {
+        "at": "2026-12-04T22:27:25.286484+00:00",
+        "id": "117730393775594410"
       }
     }
   },
@@ -1274,6 +1289,10 @@
       "feature:bagel": {
         "at": "2026-12-03T17:13:53.857317+00:00",
         "id": "a8c479f9848074904221669c25538ccc468da1c5f8da5909ff02e24855a28ab9"
+      },
+      "feature:dressing-base": {
+        "at": "2026-12-04T22:27:37.422803+00:00",
+        "id": "98f7840c33a8d7130ac6246a6a8883a9ce3ef009dab9138ce7035ca1b13cea9c"
       }
     }
   }
