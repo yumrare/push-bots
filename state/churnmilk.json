@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "compound-butter",
+    "last_slug": "garlic-herb-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -181,6 +181,10 @@
       "compound-butter": {
         "at": "2026-12-04T22:27:00.943886+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utjkvld32v"
+      },
+      "garlic-herb-butter": {
+        "at": "2026-12-05T22:15:30.117986+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xddwyhks27"
       }
     }
   },
@@ -698,6 +702,13 @@
       "name": "The Melting Cheese Guide",
       "at": "2026-12-04T23:52:05.607429+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uyc5eubw2z"
+    },
+    {
+      "kind": "feature",
+      "slug": "garlic-herb-butter",
+      "name": "Garlic & Herb Butter",
+      "at": "2026-12-05T22:15:30.117991+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xddwyhks27"
     }
   ],
   "reader": {
@@ -1092,6 +1103,10 @@
       "feature:compound-butter": {
         "at": "2026-12-04T22:26:48.469703+00:00",
         "id": "117730391379475931"
+      },
+      "feature:garlic-herb-butter": {
+        "at": "2026-12-05T22:15:17.444692+00:00",
+        "id": "117736008396172091"
       }
     }
   },
@@ -1296,6 +1311,10 @@
       "feature:compound-butter": {
         "at": "2026-12-04T22:27:00.943855+00:00",
         "id": "62ab181a49f4221e4453ce5c30da5c33eeb0ee44fecc047af26a6dcfe090d3b6"
+      },
+      "feature:garlic-herb-butter": {
+        "at": "2026-12-05T22:15:30.117957+00:00",
+        "id": "06421cc55e416dbdb11af2cba8f00ddcc051f73a1ab54119cc4c37e6e22437e2"
       }
     }
   }

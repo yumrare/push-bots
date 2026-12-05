@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "dressing-base",
+    "last_slug": "sos-chipped-beef",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -181,6 +181,10 @@
       "dressing-base": {
         "at": "2026-12-04T22:27:37.422831+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3utknysy52g"
+      },
+      "sos-chipped-beef": {
+        "at": "2026-12-05T22:16:03.193669+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xdexb7wr2i"
       }
     }
   },
@@ -698,6 +702,13 @@
       "name": "Roux & lumps, solved",
       "at": "2026-12-04T23:52:26.581861+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uycrey552e"
+    },
+    {
+      "kind": "feature",
+      "slug": "sos-chipped-beef",
+      "name": "Creamed Chipped Beef on Toast (SOS)",
+      "at": "2026-12-05T22:16:03.193675+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xdexb7wr2i"
     }
   ],
   "reader": {
@@ -1092,6 +1103,10 @@
       "feature:dressing-base": {
         "at": "2026-12-04T22:27:25.286484+00:00",
         "id": "117730393775594410"
+      },
+      "feature:sos-chipped-beef": {
+        "at": "2026-12-05T22:15:50.928187+00:00",
+        "id": "117736010593971501"
       }
     }
   },
@@ -1304,6 +1319,10 @@
       "feature:dressing-base": {
         "at": "2026-12-04T22:27:37.422803+00:00",
         "id": "98f7840c33a8d7130ac6246a6a8883a9ce3ef009dab9138ce7035ca1b13cea9c"
+      },
+      "feature:sos-chipped-beef": {
+        "at": "2026-12-05T22:16:03.193639+00:00",
+        "id": "dbcf114e39af7578bcbc34047750d7f72d0cbadf1877aa682401af40bfa7c0d5"
       }
     }
   }
