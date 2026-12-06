@@ -720,6 +720,13 @@
       "name": "Honey Butter",
       "at": "2026-12-06T22:20:43.175496+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu47jvxi2s"
+    },
+    {
+      "kind": "roundup",
+      "slug": "weekly",
+      "name": "Weekly roundup",
+      "at": "2026-12-06T22:46:47.128909+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zvksukcz2z"
     }
   ],
   "reader": {
@@ -1126,6 +1133,10 @@
       "feature:honey-butter": {
         "at": "2026-12-06T22:20:31.023337+00:00",
         "id": "117741691254046877"
+      },
+      "roundup:2026-12-06": {
+        "at": "2026-12-06T22:46:35.113126+00:00",
+        "id": "117741793765193446"
       }
     }
   },
@@ -1338,6 +1349,10 @@
       "feature:honey-butter": {
         "at": "2026-12-06T22:20:43.175461+00:00",
         "id": "e7514aa8dfa5b4eca23b85a5385d0833926c9d6c877c12efa75df75ba922e6f9"
+      },
+      "roundup:2026-12-06": {
+        "at": "2026-12-06T22:46:47.128880+00:00",
+        "id": "74f6834a75a25b1bd57711b66c2c5499129bd9aa5b08acc09428653a0cb18dad"
       }
     }
   }

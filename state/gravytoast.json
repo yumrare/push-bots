@@ -720,6 +720,13 @@
       "name": "Sausage Gravy over Biscuits",
       "at": "2026-12-06T22:21:20.279050+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu5abu5a2s"
+    },
+    {
+      "kind": "roundup",
+      "slug": "weekly",
+      "name": "Weekly roundup",
+      "at": "2026-12-06T22:47:19.916938+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zvlste7t2v"
     }
   ],
   "reader": {
@@ -1126,6 +1133,10 @@
       "feature:sausage-gravy-over-biscuits": {
         "at": "2026-12-06T22:21:08.675766+00:00",
         "id": "117741693730277084"
+      },
+      "roundup:2026-12-06": {
+        "at": "2026-12-06T22:47:07.889924+00:00",
+        "id": "117741795916063650"
       }
     }
   },
@@ -1346,6 +1357,10 @@
       "feature:sausage-gravy-over-biscuits": {
         "at": "2026-12-06T22:21:20.279020+00:00",
         "id": "45ca042984b112fe16dada23b0c66bedfd71b1a8a20017a685dc8cfe72ffd14e"
+      },
+      "roundup:2026-12-06": {
+        "at": "2026-12-06T22:47:19.916909+00:00",
+        "id": "7c2e6ddb6c8417250b97626fd0e914f7aac9a76f1a3a7c1cf2a8c0268b169694"
       }
     }
   }
