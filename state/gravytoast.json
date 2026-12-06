@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "sos-chipped-beef",
+    "last_slug": "sausage-gravy-over-biscuits",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -185,6 +185,10 @@
       "sos-chipped-beef": {
         "at": "2026-12-05T22:16:03.193669+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xdexb7wr2i"
+      },
+      "sausage-gravy-over-biscuits": {
+        "at": "2026-12-06T22:21:20.279044+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu5abu5a2s"
       }
     }
   },
@@ -709,6 +713,13 @@
       "name": "Creamed Chipped Beef on Toast (SOS)",
       "at": "2026-12-05T22:16:03.193675+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xdexb7wr2i"
+    },
+    {
+      "kind": "feature",
+      "slug": "sausage-gravy-over-biscuits",
+      "name": "Sausage Gravy over Biscuits",
+      "at": "2026-12-06T22:21:20.279050+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu5abu5a2s"
     }
   ],
   "reader": {
@@ -1111,6 +1122,10 @@
       "feature:sos-chipped-beef": {
         "at": "2026-12-05T22:15:50.928187+00:00",
         "id": "117736010593971501"
+      },
+      "feature:sausage-gravy-over-biscuits": {
+        "at": "2026-12-06T22:21:08.675766+00:00",
+        "id": "117741693730277084"
       }
     }
   },
@@ -1327,6 +1342,10 @@
       "feature:sos-chipped-beef": {
         "at": "2026-12-05T22:16:03.193639+00:00",
         "id": "dbcf114e39af7578bcbc34047750d7f72d0cbadf1877aa682401af40bfa7c0d5"
+      },
+      "feature:sausage-gravy-over-biscuits": {
+        "at": "2026-12-06T22:21:20.279020+00:00",
+        "id": "45ca042984b112fe16dada23b0c66bedfd71b1a8a20017a685dc8cfe72ffd14e"
       }
     }
   }

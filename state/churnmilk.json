@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "garlic-herb-butter",
+    "last_slug": "honey-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -185,6 +185,10 @@
       "garlic-herb-butter": {
         "at": "2026-12-05T22:15:30.117986+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xddwyhks27"
+      },
+      "honey-butter": {
+        "at": "2026-12-06T22:20:43.175489+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu47jvxi2s"
       }
     }
   },
@@ -709,6 +713,13 @@
       "name": "Garlic & Herb Butter",
       "at": "2026-12-05T22:15:30.117991+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3xddwyhks27"
+    },
+    {
+      "kind": "feature",
+      "slug": "honey-butter",
+      "name": "Honey Butter",
+      "at": "2026-12-06T22:20:43.175496+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu47jvxi2s"
     }
   ],
   "reader": {
@@ -1111,6 +1122,10 @@
       "feature:garlic-herb-butter": {
         "at": "2026-12-05T22:15:17.444692+00:00",
         "id": "117736008396172091"
+      },
+      "feature:honey-butter": {
+        "at": "2026-12-06T22:20:31.023337+00:00",
+        "id": "117741691254046877"
       }
     }
   },
@@ -1319,6 +1334,10 @@
       "feature:garlic-herb-butter": {
         "at": "2026-12-05T22:15:30.117957+00:00",
         "id": "06421cc55e416dbdb11af2cba8f00ddcc051f73a1ab54119cc4c37e6e22437e2"
+      },
+      "feature:honey-butter": {
+        "at": "2026-12-06T22:20:43.175461+00:00",
+        "id": "e7514aa8dfa5b4eca23b85a5385d0833926c9d6c877c12efa75df75ba922e6f9"
       }
     }
   }
