@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "honey-butter",
+    "last_slug": "cinnamon-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -189,6 +189,10 @@
       "honey-butter": {
         "at": "2026-12-06T22:20:43.175489+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zu47jvxi2s"
+      },
+      "cinnamon-butter": {
+        "at": "2026-12-08T04:16:42.592597+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yhosyu52i"
       }
     }
   },
@@ -727,6 +731,13 @@
       "name": "Weekly roundup",
       "at": "2026-12-06T22:46:47.128909+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3zvksukcz2z"
+    },
+    {
+      "kind": "feature",
+      "slug": "cinnamon-butter",
+      "name": "Cinnamon Butter",
+      "at": "2026-12-08T04:16:42.592603+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yhosyu52i"
     }
   ],
   "reader": {
@@ -1141,6 +1152,10 @@
       "roundup:2026-12-06": {
         "at": "2026-12-06T22:46:35.113126+00:00",
         "id": "117741793765193446"
+      },
+      "feature:cinnamon-butter": {
+        "at": "2026-12-08T04:16:30.429795+00:00",
+        "id": "117748753380429475"
       }
     }
   },
@@ -1357,6 +1372,10 @@
       "roundup:2026-12-06": {
         "at": "2026-12-06T22:46:47.128880+00:00",
         "id": "74f6834a75a25b1bd57711b66c2c5499129bd9aa5b08acc09428653a0cb18dad"
+      },
+      "feature:cinnamon-butter": {
+        "at": "2026-12-08T04:16:42.592570+00:00",
+        "id": "d9a4d68a8e992bbfaaf3ab43a427aaad12abb9e83d6fa696a140a96d4f9d9795"
       }
     }
   }
