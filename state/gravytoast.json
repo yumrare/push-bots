@@ -197,7 +197,7 @@
     }
   },
   "guide": {
-    "last_label": "Roux & lumps, solved",
+    "last_label": "All gravy guides",
     "posted": {
       "The Gravy Chart": {
         "at": "2026-12-03T18:47:03.925863+00:00",
@@ -208,8 +208,8 @@
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uycrey552e"
       },
       "All gravy guides": {
-        "at": "2026-12-01T07:42:09.253687+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoymggk2s"
+        "at": "2026-12-08T05:40:14.287412+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4555gqpao2q"
       }
     }
   },
@@ -738,6 +738,13 @@
       "name": "Chicken-Fried Steak with Cream Gravy",
       "at": "2026-12-08T04:17:18.371694+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yiplwx527"
+    },
+    {
+      "kind": "guide",
+      "slug": "All gravy guides",
+      "name": "All gravy guides",
+      "at": "2026-12-08T05:40:14.287432+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4555gqpao2q"
     }
   ],
   "reader": {

@@ -197,7 +197,7 @@
     }
   },
   "guide": {
-    "last_label": "The Melting Cheese Guide",
+    "last_label": "All dairy guides",
     "posted": {
       "The Dairy Storage Chart": {
         "at": "2026-12-03T18:46:43.436220+00:00",
@@ -208,8 +208,8 @@
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uyc5eubw2z"
       },
       "All dairy guides": {
-        "at": "2026-12-01T07:41:47.749241+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3lqoe3ntc2v"
+        "at": "2026-12-08T05:39:53.682148+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4554t3mw22i"
       }
     }
   },
@@ -738,6 +738,13 @@
       "name": "Cinnamon Butter",
       "at": "2026-12-08T04:16:42.592603+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yhosyu52i"
+    },
+    {
+      "kind": "guide",
+      "slug": "All dairy guides",
+      "name": "All dairy guides",
+      "at": "2026-12-08T05:39:53.682168+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4554t3mw22i"
     }
   ],
   "reader": {
