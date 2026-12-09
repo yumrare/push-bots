@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "chicken-fried-steak",
+    "last_slug": "open-faced-hot-turkey",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -193,6 +193,10 @@
       "chicken-fried-steak": {
         "at": "2026-12-08T04:17:18.371687+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yiplwx527"
+      },
+      "open-faced-hot-turkey": {
+        "at": "2026-12-09T01:16:59.110079+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476usilkl2z"
       }
     }
   },
@@ -745,6 +749,13 @@
       "name": "All gravy guides",
       "at": "2026-12-08T05:40:14.287432+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4555gqpao2q"
+    },
+    {
+      "kind": "feature",
+      "slug": "open-faced-hot-turkey",
+      "name": "Open-Faced Hot Turkey",
+      "at": "2026-12-09T01:16:59.110085+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476usilkl2z"
     }
   ],
   "reader": {
@@ -1167,6 +1178,10 @@
       "feature:chicken-fried-steak": {
         "at": "2026-12-08T04:17:06.466006+00:00",
         "id": "117748755734858265"
+      },
+      "feature:open-faced-hot-turkey": {
+        "at": "2026-12-09T01:16:35.694427+00:00",
+        "id": "117753708253683016"
       }
     }
   },
@@ -1395,6 +1410,10 @@
       "feature:chicken-fried-steak": {
         "at": "2026-12-08T04:17:18.371659+00:00",
         "id": "fa8fccbefa9056dcb505821627e96cec95126cf9043cbe6b4c3e217d5f4c2647"
+      },
+      "feature:open-faced-hot-turkey": {
+        "at": "2026-12-09T01:16:59.110053+00:00",
+        "id": "243396248441e901c24b6083e99ed84881872226bc539de44951272e39bcdc23"
       }
     }
   }

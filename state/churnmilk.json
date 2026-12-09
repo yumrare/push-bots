@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "cinnamon-butter",
+    "last_slug": "maple-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -193,6 +193,10 @@
       "cinnamon-butter": {
         "at": "2026-12-08T04:16:42.592597+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n44yhosyu52i"
+      },
+      "maple-butter": {
+        "at": "2026-12-09T01:16:10.250478+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476tnuekv2i"
       }
     }
   },
@@ -745,6 +749,13 @@
       "name": "All dairy guides",
       "at": "2026-12-08T05:39:53.682168+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4554t3mw22i"
+    },
+    {
+      "kind": "feature",
+      "slug": "maple-butter",
+      "name": "Maple Butter",
+      "at": "2026-12-09T01:16:10.250485+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476tnuekv2i"
     }
   ],
   "reader": {
@@ -1167,6 +1178,10 @@
       "feature:cinnamon-butter": {
         "at": "2026-12-08T04:16:30.429795+00:00",
         "id": "117748753380429475"
+      },
+      "feature:maple-butter": {
+        "at": "2026-12-09T01:15:54.004434+00:00",
+        "id": "117753705515134761"
       }
     }
   },
@@ -1387,6 +1402,10 @@
       "feature:cinnamon-butter": {
         "at": "2026-12-08T04:16:42.592570+00:00",
         "id": "d9a4d68a8e992bbfaaf3ab43a427aaad12abb9e83d6fa696a140a96d4f9d9795"
+      },
+      "feature:maple-butter": {
+        "at": "2026-12-09T01:16:10.250450+00:00",
+        "id": "f6902a3dad3ccd227356fc6ec6c55796935e679d5811e1dca1b7161231d24631"
       }
     }
   }
