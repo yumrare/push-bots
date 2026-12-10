@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "open-faced-hot-turkey",
+    "last_slug": "hot-beef-plate",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -197,6 +197,10 @@
       "open-faced-hot-turkey": {
         "at": "2026-12-09T01:16:59.110079+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476usilkl2z"
+      },
+      "hot-beef-plate": {
+        "at": "2026-12-10T05:39:45.859547+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5zz4pdh2i"
       }
     }
   },
@@ -756,6 +760,13 @@
       "name": "Open-Faced Hot Turkey",
       "at": "2026-12-09T01:16:59.110085+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476usilkl2z"
+    },
+    {
+      "kind": "feature",
+      "slug": "hot-beef-plate",
+      "name": "Hot Beef Plate",
+      "at": "2026-12-10T05:39:45.859552+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5zz4pdh2i"
     }
   ],
   "reader": {
@@ -1186,6 +1197,10 @@
       "feature:open-faced-hot-turkey": {
         "at": "2026-12-09T01:16:35.694427+00:00",
         "id": "117753708253683016"
+      },
+      "feature:hot-beef-plate": {
+        "at": "2026-12-10T05:39:33.713453+00:00",
+        "id": "117760404589746132"
       }
     }
   },
@@ -1418,6 +1433,10 @@
       "feature:open-faced-hot-turkey": {
         "at": "2026-12-09T01:16:59.110053+00:00",
         "id": "243396248441e901c24b6083e99ed84881872226bc539de44951272e39bcdc23"
+      },
+      "feature:hot-beef-plate": {
+        "at": "2026-12-10T05:39:45.859522+00:00",
+        "id": "fd51c684ea31f33b5bcaf91c62ddeae38c38bc3317788b03ab55d35a8245bf55"
       }
     }
   }

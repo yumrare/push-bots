@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "maple-butter",
+    "last_slug": "lemon-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -197,6 +197,10 @@
       "maple-butter": {
         "at": "2026-12-09T01:16:10.250478+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476tnuekv2i"
+      },
+      "lemon-butter": {
+        "at": "2026-12-10T05:39:10.051826+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5yvrfh222"
       }
     }
   },
@@ -756,6 +760,13 @@
       "name": "Maple Butter",
       "at": "2026-12-09T01:16:10.250485+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n476tnuekv2i"
+    },
+    {
+      "kind": "feature",
+      "slug": "lemon-butter",
+      "name": "Lemon Butter",
+      "at": "2026-12-10T05:39:10.051832+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5yvrfh222"
     }
   ],
   "reader": {
@@ -1186,6 +1197,10 @@
       "feature:maple-butter": {
         "at": "2026-12-09T01:15:54.004434+00:00",
         "id": "117753705515134761"
+      },
+      "feature:lemon-butter": {
+        "at": "2026-12-10T05:38:55.982207+00:00",
+        "id": "117760402113465102"
       }
     }
   },
@@ -1410,6 +1425,10 @@
       "feature:maple-butter": {
         "at": "2026-12-09T01:16:10.250450+00:00",
         "id": "f6902a3dad3ccd227356fc6ec6c55796935e679d5811e1dca1b7161231d24631"
+      },
+      "feature:lemon-butter": {
+        "at": "2026-12-10T05:39:10.051802+00:00",
+        "id": "5b22ca1ad9c9111e7a65a51cbf9375be5d23f797b28b5ef5697ab9c35de8e6ff"
       }
     }
   }
