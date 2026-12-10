@@ -205,11 +205,11 @@
     }
   },
   "guide": {
-    "last_label": "All dairy guides",
+    "last_label": "The Dairy Storage Chart",
     "posted": {
       "The Dairy Storage Chart": {
-        "at": "2026-12-03T18:46:43.436220+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwr6jqak2t"
+        "at": "2026-12-10T06:48:23.760378+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbv5pgrs22"
       },
       "The Melting Cheese Guide": {
         "at": "2026-12-04T23:52:05.607410+00:00",
@@ -767,6 +767,13 @@
       "name": "Lemon Butter",
       "at": "2026-12-10T05:39:10.051832+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5yvrfh222"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Dairy Storage Chart",
+      "name": "The Dairy Storage Chart",
+      "at": "2026-12-10T06:48:23.760401+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbv5pgrs22"
     }
   ],
   "reader": {

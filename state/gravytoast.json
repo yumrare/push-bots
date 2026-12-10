@@ -205,11 +205,11 @@
     }
   },
   "guide": {
-    "last_label": "All gravy guides",
+    "last_label": "The Gravy Chart",
     "posted": {
       "The Gravy Chart": {
-        "at": "2026-12-03T18:47:03.925863+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3rwrs3a2o27"
+        "at": "2026-12-10T06:48:44.762787+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbvrq7ef2g"
       },
       "Roux & lumps, solved": {
         "at": "2026-12-04T23:52:26.581841+00:00",
@@ -767,6 +767,13 @@
       "name": "Hot Beef Plate",
       "at": "2026-12-10T05:39:45.859552+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5zz4pdh2i"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Gravy Chart",
+      "name": "The Gravy Chart",
+      "at": "2026-12-10T06:48:44.762834+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbvrq7ef2g"
     }
   ],
   "reader": {

@@ -101,7 +101,7 @@
     }
   },
   "guide": {
-    "last_label": "Ghost pepper, profiled",
+    "last_label": "Scorpion pepper, profiled",
     "posted": {
       "The Heat Guide": {
         "at": "2026-12-03T18:47:24.644242+00:00",
@@ -116,8 +116,8 @@
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n45562hb5n27"
       },
       "Scorpion pepper, profiled": {
-        "at": "2026-11-26T00:59:22.970005+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n36hu6ksmo2v"
+        "at": "2026-12-10T06:49:05.747725+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbwfqsix2i"
       },
       "The Warm shelf": {
         "at": "2026-11-28T00:31:50.538349+00:00",
@@ -472,6 +472,13 @@
       "name": "Ghost pepper, profiled",
       "at": "2026-12-08T05:40:34.953931+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n45562hb5n27"
+    },
+    {
+      "kind": "guide",
+      "slug": "Scorpion pepper, profiled",
+      "name": "Scorpion pepper, profiled",
+      "at": "2026-12-10T06:49:05.747748+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbwfqsix2i"
     }
   ],
   "reader": {
