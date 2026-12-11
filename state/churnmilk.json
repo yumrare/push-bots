@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "lemon-butter",
+    "last_slug": "irish-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -201,6 +201,10 @@
       "lemon-butter": {
         "at": "2026-12-10T05:39:10.051826+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4c5yvrfh222"
+      },
+      "irish-butter": {
+        "at": "2026-12-11T07:34:50.551435+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euwqqwmw2e"
       }
     }
   },
@@ -774,6 +778,13 @@
       "name": "The Dairy Storage Chart",
       "at": "2026-12-10T06:48:23.760401+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbv5pgrs22"
+    },
+    {
+      "kind": "feature",
+      "slug": "irish-butter",
+      "name": "Irish Butter",
+      "at": "2026-12-11T07:34:50.551441+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euwqqwmw2e"
     }
   ],
   "reader": {
@@ -1212,6 +1223,10 @@
       "feature:lemon-butter": {
         "at": "2026-12-10T05:38:55.982207+00:00",
         "id": "117760402113465102"
+      },
+      "feature:irish-butter": {
+        "at": "2026-12-11T07:34:38.416053+00:00",
+        "id": "117766519404286084"
       }
     }
   },
@@ -1440,6 +1455,10 @@
       "feature:lemon-butter": {
         "at": "2026-12-10T05:39:10.051802+00:00",
         "id": "5b22ca1ad9c9111e7a65a51cbf9375be5d23f797b28b5ef5697ab9c35de8e6ff"
+      },
+      "feature:irish-butter": {
+        "at": "2026-12-11T07:34:50.551405+00:00",
+        "id": "6cb5c74b84a241d0f1268e979cdb06040e4ed317848e50ea5416af76f74f7242"
       }
     }
   }
