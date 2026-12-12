@@ -1,5 +1,5 @@
-# Push-bots fleet report — 2026-12-11 10:35 UTC
+# Push-bots fleet report — 2026-12-12 10:43 UTC
 
-- **churnmilk**: 51 features posted; last Irish Butter 3h ago — ok; 0 Tumblr mirrors; 59 Mastodon mirrors; 57 Nostr mirrors
-- **gravytoast**: 51 features posted; last Country Ham with Red-Eye Gravy 3h ago — ok; 0 Tumblr mirrors; 59 Mastodon mirrors; 59 Nostr mirrors
-- **overpepper**: 24 features posted; last Hot Pepper Sauce 691h ago — STALE (>48h); 0 Tumblr mirrors; 32 Mastodon mirrors; 30 Nostr mirrors
+- **churnmilk**: 52 features posted; last Whey Butter 3h ago — ok; 0 Tumblr mirrors; 60 Mastodon mirrors; 58 Nostr mirrors
+- **gravytoast**: 52 features posted; last Biscuits with Chocolate Gravy 3h ago — ok; 0 Tumblr mirrors; 60 Mastodon mirrors; 60 Nostr mirrors
+- **overpepper**: 24 features posted; last Hot Pepper Sauce 715h ago — STALE (>48h); 0 Tumblr mirrors; 32 Mastodon mirrors; 30 Nostr mirrors
