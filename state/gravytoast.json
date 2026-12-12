@@ -213,15 +213,15 @@
     }
   },
   "guide": {
-    "last_label": "The Gravy Chart",
+    "last_label": "Roux & lumps, solved",
     "posted": {
       "The Gravy Chart": {
         "at": "2026-12-10T06:48:44.762787+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbvrq7ef2g"
       },
       "Roux & lumps, solved": {
-        "at": "2026-12-04T23:52:26.581841+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uycrey552e"
+        "at": "2026-12-12T08:43:19.219632+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hjainsjk2m"
       },
       "All gravy guides": {
         "at": "2026-12-08T05:40:14.287412+00:00",
@@ -796,6 +796,13 @@
       "name": "Biscuits with Chocolate Gravy",
       "at": "2026-12-12T07:38:46.232882+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hfmoqrnk24"
+    },
+    {
+      "kind": "guide",
+      "slug": "Roux & lumps, solved",
+      "name": "Roux & lumps, solved",
+      "at": "2026-12-12T08:43:19.219685+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hjainsjk2m"
     }
   ],
   "reader": {

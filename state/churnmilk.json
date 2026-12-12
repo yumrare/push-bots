@@ -213,15 +213,15 @@
     }
   },
   "guide": {
-    "last_label": "The Dairy Storage Chart",
+    "last_label": "The Melting Cheese Guide",
     "posted": {
       "The Dairy Storage Chart": {
         "at": "2026-12-10T06:48:23.760378+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4cbv5pgrs22"
       },
       "The Melting Cheese Guide": {
-        "at": "2026-12-04T23:52:05.607410+00:00",
-        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n3uyc5eubw2z"
+        "at": "2026-12-12T08:42:58.577941+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hj7uxt4s25"
       },
       "All dairy guides": {
         "at": "2026-12-08T05:39:53.682148+00:00",
@@ -796,6 +796,13 @@
       "name": "Whey Butter",
       "at": "2026-12-12T07:38:12.887985+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hflnszft24"
+    },
+    {
+      "kind": "guide",
+      "slug": "The Melting Cheese Guide",
+      "name": "The Melting Cheese Guide",
+      "at": "2026-12-12T08:42:58.577955+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hj7uxt4s25"
     }
   ],
   "reader": {
