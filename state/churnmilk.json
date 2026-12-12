@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "irish-butter",
+    "last_slug": "whey-butter",
     "posted": {
       "cheddar": {
         "at": "2026-10-19T22:21:57.274877+00:00",
@@ -205,6 +205,10 @@
       "irish-butter": {
         "at": "2026-12-11T07:34:50.551435+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euwqqwmw2e"
+      },
+      "whey-butter": {
+        "at": "2026-12-12T07:38:12.887979+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hflnszft24"
       }
     }
   },
@@ -785,6 +789,13 @@
       "name": "Irish Butter",
       "at": "2026-12-11T07:34:50.551441+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euwqqwmw2e"
+    },
+    {
+      "kind": "feature",
+      "slug": "whey-butter",
+      "name": "Whey Butter",
+      "at": "2026-12-12T07:38:12.887985+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hflnszft24"
     }
   ],
   "reader": {
@@ -1231,6 +1242,10 @@
       "feature:irish-butter": {
         "at": "2026-12-11T07:34:38.416053+00:00",
         "id": "117766519404286084"
+      },
+      "feature:whey-butter": {
+        "at": "2026-12-12T07:37:59.700402+00:00",
+        "id": "117772194888894841"
       }
     }
   },
@@ -1463,6 +1478,10 @@
       "feature:irish-butter": {
         "at": "2026-12-11T07:34:50.551405+00:00",
         "id": "6cb5c74b84a241d0f1268e979cdb06040e4ed317848e50ea5416af76f74f7242"
+      },
+      "feature:whey-butter": {
+        "at": "2026-12-12T07:38:12.887951+00:00",
+        "id": "fde9482d35aed22adf77724041a897e50c643e32753617574a30f89675baf5ef"
       }
     }
   }

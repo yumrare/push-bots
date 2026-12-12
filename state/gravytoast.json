@@ -1,6 +1,6 @@
 {
   "feature": {
-    "last_slug": "country-ham-red-eye",
+    "last_slug": "biscuits-chocolate-gravy",
     "posted": {
       "sawmill-gravy": {
         "at": "2026-10-19T22:22:19.281350+00:00",
@@ -205,6 +205,10 @@
       "country-ham-red-eye": {
         "at": "2026-12-11T07:35:26.552167+00:00",
         "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euxrkop52i"
+      },
+      "biscuits-chocolate-gravy": {
+        "at": "2026-12-12T07:38:46.232875+00:00",
+        "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hfmoqrnk24"
       }
     }
   },
@@ -785,6 +789,13 @@
       "name": "Country Ham with Red-Eye Gravy",
       "at": "2026-12-11T07:35:26.552173+00:00",
       "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4euxrkop52i"
+    },
+    {
+      "kind": "feature",
+      "slug": "biscuits-chocolate-gravy",
+      "name": "Biscuits with Chocolate Gravy",
+      "at": "2026-12-12T07:38:46.232882+00:00",
+      "ref": "at://did:plc:4eixqejus2ulnko4dge6pemv/app.bsky.feed.post/3n4hfmoqrnk24"
     }
   ],
   "reader": {
@@ -1231,6 +1242,10 @@
       "feature:country-ham-red-eye": {
         "at": "2026-12-11T07:35:14.551392+00:00",
         "id": "117766521762816839"
+      },
+      "feature:biscuits-chocolate-gravy": {
+        "at": "2026-12-12T07:38:33.936696+00:00",
+        "id": "117772197149447036"
       }
     }
   },
@@ -1471,6 +1486,10 @@
       "feature:country-ham-red-eye": {
         "at": "2026-12-11T07:35:26.552137+00:00",
         "id": "8614dd05351c6bea4b1b503cbff98691bc9be630ac1efa28aca48e01c2861619"
+      },
+      "feature:biscuits-chocolate-gravy": {
+        "at": "2026-12-12T07:38:46.232847+00:00",
+        "id": "9c51fbed0dd23f79ed95e94b52b281affcbd627542bab35cc3e0cd383ba38072"
       }
     }
   }
